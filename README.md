@@ -8,6 +8,7 @@
 
 **Fitness Stuff**
 - 09/14/2024 [HWPO Review](/Fitness/HWPO-review.html)
+- 12/18/2026 [Improving Diet Round 1](/Fitness/Improving-Diet-Round-1)
 
 **Developers Journal**
 - [09/30/2024](/devJournal/9-30-2024.html)

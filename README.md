@@ -7,7 +7,8 @@
 - 09/11/2024 [Making This Blog](/Projects/making-this-blog.html)
 
 **Fitness Stuff**
-- 12/18/2026 [Improving Diet Round 1](/Fitness/Improving-Diet-Round-1)
+- 12/21/2026 [Claude Is Trying To Edit My Genes](/Fitness/Claude-Is-Trying-To-Edit-My-Genes)
+- 12/18/2026 [You Are What You Eat](/Fitness/You-Are-What-You-Eat)
 - 09/14/2024 [HWPO Review](/Fitness/HWPO-review.html)
 
 **Developers Journal**
